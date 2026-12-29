@@ -1,1 +1,1 @@
-go run .\costanalysis\cmd\main\
+go run .\cmd\main\
