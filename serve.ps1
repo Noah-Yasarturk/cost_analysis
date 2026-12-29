@@ -1,0 +1,1 @@
+go run .\costanalysis\cmd\main\
