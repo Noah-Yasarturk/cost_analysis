@@ -3,7 +3,11 @@ module cost_analysis
 go 1.27.3
 
 require (
-	github.com/coregx/gxpdf v0.10.0 // indirect
+	github.com/coregx/gxpdf v0.10.0
+	github.com/labstack/echo/v5 v5.5.0
+)
+
+require (
 	github.com/richardlehane/mscfb v1.0.10 // indirect
 	github.com/richardlehane/msoleps v1.0.6 // indirect
 	github.com/tiendc/go-deepcopy v1.7.2 // indirect
