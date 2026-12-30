@@ -1,4 +1,4 @@
-module costanalysis
+module cost_analysis
 
 go 1.27.3
 
