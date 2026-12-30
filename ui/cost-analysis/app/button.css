@@ -1,0 +1,13 @@
+.fileSelector {
+    font-family: --font-geist-sans;
+    padding: 0.75rem;
+    border-radius: 14px;
+    border-style: ridge;
+
+    background-color: #a7b4f2;
+}
+
+.fileSelector:hover {
+    border-style: double;
+    border-color: rgb(29, 7, 128);
+}

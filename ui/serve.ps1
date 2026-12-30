@@ -1,1 +1,1 @@
-npm --prefix ./ui/cost-analysis run start 
+npm --prefix ./ui/cost-analysis run dev 
