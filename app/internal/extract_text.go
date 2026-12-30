@@ -8,7 +8,7 @@ import (
 	"github.com/coregx/gxpdf"
 )
 
-const DATA_DIR = "./_data"
+const DATA_DIR = "./../_data"
 
 func ExtractAllStatements() error {
 	fmt.Println("Extracting all contents in " + DATA_DIR)
