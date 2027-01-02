@@ -2,8 +2,14 @@
 
 import { ChangeEvent, useRef, useState } from "react";
 import "../button.css"
+import { LuArrowRight } from "react-icons/lu";
 
-export function UploadFileButton() {
+
+interface SelectedFile {
+    pdfFileDataHandler: (dataPassed: File) => void;
+}
+
+export function UploadFileButton(p: SelectedFile) {
     const fileInputRef = useRef<HTMLInputElement>(null);
     const [selectedFile, setSelectedFile] = useState<File | null>(null);
 
@@ -14,6 +20,7 @@ export function UploadFileButton() {
     const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
         const file = event.target.files?.[0] ?? null;
         setSelectedFile(file);
+        if (file) p.pdfFileDataHandler(file)
         // Reset event input
         event.target.value = '';
     }
@@ -36,7 +43,7 @@ export function UploadFileButton() {
                 style={{ display: 'none' }}
             />
 
-            {/* Custom UI trigger */}
+            {/* File selection button */}
             <button type="button" className="fileSelector" onClick={handleButtonClick}
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
@@ -45,7 +52,7 @@ export function UploadFileButton() {
             </button>
 
 
-            {/* File name  */}
+            {/* Display selected file  */}
             <div id="whatFileIsSelected" style={{
                 "padding": "0.5rem",
                 textAlign: "center"
@@ -54,7 +61,7 @@ export function UploadFileButton() {
             </div>
 
             {/* Once file selected, click to begin categorization */}
-            {selectedFile && <button>Categorize</button>}
+            {selectedFile && <button className="goNext">Categorize<LuArrowRight/></button>}
 
 
         </div>
