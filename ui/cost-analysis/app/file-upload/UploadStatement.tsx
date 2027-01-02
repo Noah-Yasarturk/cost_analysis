@@ -12,9 +12,9 @@ export function UploadStatement() {
         console.log(`Got file from selection: ${selectedPdf.name} ${selectedPdf.type}`)
 
         const formData = new FormData();
-        formData.append(selectedPdf.name, selectedPdf)
+        formData.append('statement', selectedPdf)
         try {
-            const result = await fetch('http://localhost:8080/cc-statement',
+            const result = await fetch('http://localhost:8080/cc-statement', // TODO: env config
                 {
                     method: 'POST',
                     body: formData
